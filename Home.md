@@ -22,8 +22,8 @@ nano04rc mdapp_fake
 │  Use it with care!                                                       │
 ╰──────────────────────────────────────────────────────────────────────────╯
 Loading /nfs/home/plasorak/.nanorc.json
-[14:26:00] INFO     RunDB socket http://np04-srv-021:5000/                                              __main_np04__.py:65
-           INFO     RunRegistryDB socket http://np04-srv-021:5005/                                      __main_np04__.py:66
+[14:26:00] INFO     RunDB socket http://np04-srv-021:5000/
+           INFO     RunRegistryDB socket http://np04-srv-021:5005/
 shonky np04rc> 
 ```
 
@@ -96,7 +96,7 @@ Best thing since sliced bread! # Again, up and running
   ]
 ]
 ```
-So far so good, but what about the configuration (again, change the `127` with the run number)
+So far so good, but what about the configuration files? Again, change the `127` with the run number and use the correct password and username:
 ```
 > curl -u USRNAME:PASSWORD -X GET -J np04-srv-021:5005/runregistry/getRunBlob/127 > config_r127.tgz
   % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
