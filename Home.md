@@ -4,8 +4,8 @@
 First you need to checkout nanorc (not in `sourcecode`) and checkout the correct branch:
 
 ```
-git checkout git@github.com:DUNE-DAQ/nanorc.git
-git checkout feature/plasorak_run_registry # you only need to do that before PR31 gets approved
+> git checkout git@github.com:DUNE-DAQ/nanorc.git
+> git checkout feature/plasorak_run_registry # you only need to do that before PR31 gets approved
 ```
 
 You also need the the `dotnanorc` file, which holds the credentials of the databases and their addresses. You can symlink `/nfs/home/plasorak/.nanorc.json` to your home directory (which is the default location)
@@ -13,7 +13,7 @@ You also need the the `dotnanorc` file, which holds the credentials of the datab
 Next, you can fire up `nano04rc`, with the configuration (which in this case will be `mdapp_fake` to follow the example in the minidaq app):
 
 ```
-nano04rc mdapp_fake
+> nano04rc mdapp_fake
 ╭──────────────────────────────────────────────────────────────────────────╮
 │                              Shonky NanoRC                               │
 │  This is an admittedly shonky nanp RC to control DUNE-DAQ applications.  │
@@ -76,7 +76,7 @@ Let's have a look at the last entry on run number database (you should change `U
 > curl -u USRNAME:PASSWORD -X GET np04-srv-021:5000/
 Best thing since sliced bread # Yep, it's up and running
 > curl -u USRNAME:PASSWORD -X GET np04-srv-021:5000/runnumber/get
-[[[127]]] # That looks like the run number we are using
+[[[127]]] # That looks like the run number we were using
 ```
 
 Now for the run registry (make sure you change the trailing `127` to the correct run number):
