@@ -1,10 +1,10 @@
 # nanorc Wiki
 
 ## How to run/test the run registry implementation
-First you need to checkout nanorc (not in `sourcecode`) and checkout the correct branch:
+First you need to clone nanorc (not in `sourcecode`) and checkout the correct branch:
 
 ```
-> git checkout git@github.com:DUNE-DAQ/nanorc.git
+> git clone git@github.com:DUNE-DAQ/nanorc.git
 > git checkout feature/plasorak_run_registry # you only need to do that before PR31 gets approved
 ```
 
