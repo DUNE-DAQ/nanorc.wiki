@@ -49,7 +49,7 @@ Assuming everything went well, you should get that the last successful command i
 
 Let's start the run:
 ```
-shonky np04rc> start --run-type TEST
+shonky np04rc> start TEST
 [...]
 [14:32:22] Started run #127, saving run data in ('.//RunConf_127/', 'RunConf_127.tgz', 'run_registry_db')                                                                                        core.py:221
 [...]
