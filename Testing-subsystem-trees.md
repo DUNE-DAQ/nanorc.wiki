@@ -1,26 +1,40 @@
 So you want to test subsystem trees...
 
-The first stage is to get a normal `nanorc` up and running, instructions are at [this link](https://dune-daq-sw.readthedocs.io/en/latest/packages/minidaqapp/InstructionsForCasualUsers/).
+The first stage is to get a normal `nanorc` up and running, by following the instructions listed below (freely adapted from [this link](https://dune-daq-sw.readthedocs.io/en/latest/packages/minidaqapp/InstructionsForCasualUsers/)).
 
-To do something interesting, we need at least 2 different configurations, let's go for 2 listrev application and the minidaqapp (the last one of which you should already have if you have followed step #8 of the link above).
-
-```
-> cd <workdir>/sourcecode
-> git clone https://github.com/DUNE-DAQ/listrev.git -b develop
-> cd listrev/python/listrev/nanorc/
-> python twolr_gen.py listrev_2_conf
-> mv listrev_2_conf /in/the/same/directory/as/mdapp_fake # from earlier steps
-```
-[Listrev read the docs](https://dune-daq-sw.readthedocs.io/en/latest/packages/listrev/) seems a bit outdated to run these. Let me know if the `python twolr_gen.py` does not work.
-
-Next we need to checkout `nanorc`, let's do that from the top `<workdir>`.
+To do something interesting, we need at least 2 different configurations, let's go for 2 listrev application and the minidaqapp.
 
 ```
-> cd <workdir>
+## Work from home directory
+> cd ~
+## Standard dunedaq setup
+> mkdir testing_nanorc
+> cd testing_nanorc
+> source /cvmfs/dunedaq.opensciencegrid.org/setup_dunedaq.sh
+> setup_dbt dunedaq-v2.8.0
+> dbt-create.sh dunedaq-v2.8.0 dunedaq
+> cd dunedaq
+> dbt-workarea-env
+> cd ..
+## We need to get on the WWW!
+> source ~np04daq/bin/web_proxy.sh
+## Grab the frames
+> curl -o frames.bin -O https://cernbox.cern.ch/index.php/s/7qNnuxD8igDOVJT/download
+## Generate the minidaqapp AND listrev configuration
+> python -m minidaqapp.nanorc.mdapp_multiru_gen -d ./frames.bin -o . -s 10 mdapp_fake
+> python -m listrev.nanorc.twolr_gen listrev_2_conf
+```
+
+Next we need to checkout `nanorc`, let's do that from the top.
+
+```
 > git clone git@github.com:DUNE-DAQ/nanorc.git
 > cd nanorc
 > git checkout plasorak/subsystem-trees
+## We need **anytree** to do that
+> pip install anytree
 > pip install -U -e .
+> cd ..
 ```
 
 Let's now create the `top_level.json`.
