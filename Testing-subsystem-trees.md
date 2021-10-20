@@ -82,6 +82,11 @@ All the way at the bottom of this same file you will need to change the port aga
 55    }
 ```
 
+Don't forget to remove the web proxy, otherwise we can't talk to applications
+```
+> source ~np04daq/bin/web_proxy.sh -u
+```
+
 Now after saving all this, you can execute `nanorc top_level.json`:
  - `boot` will send boot command to everything, and you cannot boot single part of the system
  - `init /` or `init /root` will send init to everything. `init /root/lrevs`  will only initialise the lrevs.
