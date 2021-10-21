@@ -42,6 +42,7 @@ Let's now create the `top_level.json`.
 Open your favourite text editor and enter:
 ```
 {
+    "apparatus_id": "stuff",
     "lrevs": {
         "lr1s": {
             "conf-dir":"listrev_2_conf"
