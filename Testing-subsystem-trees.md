@@ -44,16 +44,12 @@ Open your favourite text editor and enter:
 {
     "apparatus_id": "stuff",
     "lrevs": {
-        "lr1s": {
-            "conf-dir":"listrev_2_conf"
-        }
+        "lr1s": "listrev_2_conf"
     },
-    "daq": {
-        "conf-dir": "mdapp_fake"
-    }
+    "daq": "mdapp_fake"
 }
 ```
-This should create the tree of the 2 subsytems `/root/lrevs/lr1s/` with your listrev configuration, and `/root/daq` with the minidaqapp.
+This should create the tree of the 2 subsytems `/stuff/lrevs/lr1s/` with your listrev configuration, and `/stuff/daq` with the minidaqapp.
 
 Now you should make sure you have `listrev_2_conf`, `mdapp_fake` and `top_level.json` in your PWD.
 
@@ -90,7 +86,7 @@ Don't forget to remove the web proxy, otherwise we can't talk to applications
 
 Now after saving all this, you can execute `nanorc top_level.json`:
  - `boot` will send boot command to everything, and you cannot boot single part of the system
- - `init /` or `init /root` will send init to everything. `init /root/lrevs`  will only initialise the lrevs.
+ - `init` or `init /stuff` will send init to everything. `init /stuff/lrevs`  will only initialise the lrevs.
  - Similarly, for `conf`, `pause`, `resume` and `scrap` you _can_ give a path (if you don't it will send the command to all the tree)
  - `start`, `stop`, `terminate` (and `boot` as we have seen it before) can only send commands to the entirety of the tree.
 
