@@ -43,6 +43,8 @@ Web GUI (better name should be made up) should provide the same functionality as
 * Browse nodes via tree view on the left.
 * Try to break it
 * When you break it, please, email to zbynek.kral@cern.ch
+* How should it look like:
+![](https://github.com/DUNE-DAQ/nanorc/blob/plasorak/web_and_rest_nanorc/docs/WebGUIscreen.png)
 ### Known issues
 * Control elements don't load - only once in twenty or so loads. Unknown reason. Solution: reload
 * Button is not responding on the click. Unknown reason. Solution: click again
