@@ -49,3 +49,4 @@ Web GUI (better name should be made up) should provide the same functionality as
 * Control elements don't load - only once in twenty or so loads. Unknown reason. Solution: reload
 * Button is not responding on the click. Unknown reason. Solution: click again
 * Interface resets on reload. Sessions with cookies are not implemented yet. Solution: don't reload unless you need to
+* Temporary use of 1s ajax call for status multiplicates occurrence of the issues
