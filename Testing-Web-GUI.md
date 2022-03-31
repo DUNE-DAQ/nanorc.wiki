@@ -4,7 +4,10 @@
 ### Introduction
 First you need to set up nanorc (see `https://github.com/DUNE-DAQ/nanorc` readme)
 
-Once you are able to run `nanorc` checkout the branch `plasorak/web_and_rest_nanorc`
+Once you are able to run `nanorc` checkout the branch `plasorak/web_and_rest_nanorc`.
+
+Don't forget to `pip install .` inside the nanorc folder!
+
 To run the REST and Web GUI run the command `nanowebrc`. In theory and if you are running nanorc on your computer only the `nanowebrc` and name of your generated configuration should be sufficient.
 
 #### If you are using proxy
