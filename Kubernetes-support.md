@@ -56,7 +56,7 @@ If the application crashed you can still get the log by adding `--previous` to t
 
 ## Known missing functionality
 
-* Data file appears in the `/dunedaq/run` directory of the dataflow pod in the current tests. Working on supporting `/data/*` on host from configuration.
+* Data files appear in the `/dunedaq/run` directory of the dataflow pod in the current tests. Working on supporting `/data*` on host from configuration.
 
 * Image generation doesn't work with `spack` builds. To be fixed very soon.
 
