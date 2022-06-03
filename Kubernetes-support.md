@@ -8,7 +8,7 @@ This page describes the functionality which is supported within Kubernetes in v3
 
 Partitions are supported to the same level that they are in the `ssh` version of `nanorc`, that is two instances of `nanorc` may be run concurrently.
 
-The `k8s` version implements a first version of resource management: Felix cards and data storage (true?) cannot be claimed by more than one partition.
+The `k8s` version implements a first version of resource management: Felix cards and data storage (tested?) cannot be claimed by more than one partition. Readout apps start on the hosts specified in the configuration, all other apps have anti-affinity with readout apps, so start on other hosts.
 
 ## Known missing functionality
 
