@@ -8,7 +8,7 @@ The Kubernetes prototype process manager in `nanorc` knows about three types of 
 
 Applications are run in `pods` with a restart policy of never, so failing applications are not restarted.
 
-Applications can make use of a set of `microservices` either outside the k8s cluster or inside, in addition to the other services running on the NP04 cluster.
+`nanorc` makes use of a set of `microservices` either outside the k8s cluster or inside, in addition to the other services running on the NP04 cluster.
 
 ### Partitions and resource management
 
