@@ -4,15 +4,19 @@ This page describes the functionality which is supported within Kubernetes in v3
 
 ## Overview
 
+The Kubernetes prototype process manager in `nanorc` knows about three types of DUNE DAQ applications: readout applications, dataflow applications and all other applications. Applications are booted in the order above, with anti-affinity between readout applications and all other applications (they cannot be started on the same host).   
+
 ### Partitions and resource management
 
 Partitions are supported to the same level that they are in the `ssh` version of `nanorc`, that is two instances of `nanorc` may be run concurrently.
 
-The `k8s` version implements a first version of resource management: Felix cards and data storage (tested?) cannot be claimed by more than one partition. Readout apps start on the hosts specified in the configuration, all other apps have anti-affinity with readout apps, so start on other hosts.
+The `k8s` version implements a first version of resource management: Felix cards and data storage (?) cannot be claimed by more than one partition. Readout apps start on the hosts specified in the configuration, all other apps have anti-affinity with readout apps, so start on other hosts.
 
 ## Known missing functionality
 
-* Data file appears in the `/dunedaq/run` directory of the dataflow pod in the current tests. Working on supporting `/data/*`.
+* Data file appears in the `/dunedaq/run` directory of the dataflow pod in the current tests. Working on supporting `/data/*` on host from configuration.
+
+* Image generation doesn't work with `spack` builds. To be fixed very soon.
 
 * It is currently not possible to address more than one Felix card on the same host (not a problem at NP04)
 
