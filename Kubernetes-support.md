@@ -12,7 +12,9 @@ The `k8s` version implements a first version of resource management: Felix cards
 
 ## Known missing functionality
 
-It is currently not possible to address two Felix cards on the same host.
+* Data file appears in the `/dunedaq/run` directory of the dataflow pod in the current tests. Working on supporting `/data/*`.
+
+* It is currently not possible to address more than Felix cards on the same host (not a problem at NP04)
 
 ## Testing
 
