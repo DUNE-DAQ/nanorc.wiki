@@ -4,7 +4,7 @@ This page describes the functionality which is supported within Kubernetes in v3
 
 ## Overview
 
-The Kubernetes prototype process manager in `nanorc` knows about three types of DUNE DAQ applications: readout applications, dataflow applications and all other applications. Applications are booted in the order above, with anti-affinity between readout applications and all other applications (they cannot be started on the same host).
+The Kubernetes prototype process manager in `nanorc` knows about three types of DUNE DAQ applications: readout applications, dataflow applications and other applications. Applications are booted in the order above, with anti-affinity between readout applications and all other applications (they cannot be started on the same host).
 
 Applications are run in `pods` with a restart policy of never, so failing applications are not restarted.
 
