@@ -31,6 +31,6 @@ Testing instructions with nightly builds are here: https://github.com/DUNE-DAQ/p
 
 ### Tested configurations
 
-* Single Felix readout on srv-026
+* Config: readout=srv-026, trigger, DFO, dataflow, hsi, dqm=localhost (tested on srv-015) 
 
 `daqconf_multiru_gen --image  np04docker.cern.ch/dunedaq-local/pocket-daq-area-cvmfs:N22-05-25-cs8 --host-ru np04-srv-026 --ers-impl cern --opmon-impl cern daq`
