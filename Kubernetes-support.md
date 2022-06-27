@@ -76,6 +76,7 @@ Current config:
 |np04-srv-004|Storage|
 
 Testing instructions with nightly builds are here: https://github.com/DUNE-DAQ/pocket/wiki/k8s-with-nightlies-leading-to-v3.0.0
+Post v3, you can follow: https://github.com/DUNE-DAQ/pocket/wiki/K8s-for-DAQ-Apps
 
 ### Tested configurations
 
