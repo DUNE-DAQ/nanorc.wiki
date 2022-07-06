@@ -49,16 +49,13 @@ To get the log, open a new terminal
 
 ```sh
 $ kubectl logs dataflow0 -n partition-name
-
 ```
 
 If the application crashed you can still get the log by adding `--previous` to the end of the command.
 
 ## Known missing functionality
 
-* Data files appear in the `/dunedaq/run` directory of the dataflow pod in the current tests. Working on supporting `/data*` on host from configuration.
-
-* Image generation doesn't work with `spack` builds. To be fixed very soon.
+* Data files appear in the `/dataX/pvc-{XXX}` (where XXX is a big list of hash) directory. The data files are moved to their corresponding `/dataX` after `terminate`.
 
 * It is currently not possible to address more than one Felix card on the same host (not a problem at NP04)
 
@@ -77,8 +74,7 @@ Current config:
 |np04-srv-025||
 |np04-srv-004|Storage|
 
-Testing instructions with nightly builds are here: https://github.com/DUNE-DAQ/pocket/wiki/k8s-with-nightlies-leading-to-v3.0.0
-Post v3, you can follow: https://github.com/DUNE-DAQ/pocket/wiki/K8s-for-DAQ-Apps
+Testing instructions with nightly builds are here: https://github.com/DUNE-DAQ/pocket/wiki/K8s-for-DAQ-Apps
 
 ### Tested configurations
 
