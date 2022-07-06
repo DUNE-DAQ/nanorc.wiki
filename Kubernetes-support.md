@@ -55,7 +55,7 @@ If the application crashed you can still get the log by adding `--previous` to t
 
 ## Known missing functionality
 
-* Data files appear in the `/dataX/pvc-{XXX}` (where XXX is a big list of hash) directory. The data files are moved to their corresponding `/dataX` after `terminate`.
+* Data files appear in the `/dataX/pvc-{XXX}` (where `{XXX}` is a long hash) directory. The data files are moved to their corresponding `/dataX` after `terminate`.
 
 * It is currently not possible to address more than one Felix card on the same host (not a problem at NP04)
 
