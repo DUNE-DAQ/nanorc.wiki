@@ -70,9 +70,11 @@ Current config:
 
 | Node | Purpose/notes  |
 --- | --- |
-|np04-srv-015|Control plane|
-|np04-srv-026|Felix card host|
+|np04-srv-015|Control plane| 
+|np04-srv-026|Felix card host| 
+|np04-srv-029|Felix card host|
 |np04-srv-016||
+|np04-srv-025||
 |np04-srv-004|Storage|
 
 Testing instructions with nightly builds are here: https://github.com/DUNE-DAQ/pocket/wiki/k8s-with-nightlies-leading-to-v3.0.0
