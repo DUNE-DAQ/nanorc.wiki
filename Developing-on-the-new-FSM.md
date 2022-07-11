@@ -1,0 +1,13 @@
+Follow the instructions here: https://github.com/DUNE-DAQ/daqconf/wiki/Instructions-for-setting-up-a-development-software-area
+
+Extra packages to checkout, on the branch `feature/extra_stop_commands`:
+ - nanorc
+ - appfwk
+ - timinglibs
+ - trigger
+ - daqconf
+
+Package to left to modify (move them on the list above when done):
+ - dfmodules (DFO): needs to respond to the `drain_dataflow` command
+ - readoutlib and/or readoutmodules: needs to respond to `stop_trigger_sources` command
+ - DQM: needs to respond to the `drain_dataflow` command
