@@ -15,4 +15,4 @@ Package to left to modify (move them on the list above when done):
 Please use the same branch name!
 
 FSM diagram:
-![The FSM](https://indico.fnal.gov/event/55330/#preview:205054)
+![The FSM](https://indico.fnal.gov/event/55330/contributions/245900/attachments/156924/205054/DUNE_FSM.drawio.png)
