@@ -13,3 +13,6 @@ Package to left to modify (move them on the list above when done):
  - DQM: needs to respond to the `drain_dataflow` command
 
 Please use the same branch name!
+
+FSM diagram:
+![The FSM](https://indico.fnal.gov/event/55330/#preview:205054)
