@@ -6,12 +6,13 @@ Extra packages to checkout, all of them on the branch `feature/extra_stop_comman
  - timinglibs
  - trigger
  - daqconf
+ - DQM
+ - dfmodules
+ - rcif
 
 Package to left to modify (move them on the list above when done):
- - dfmodules (DFO): needs to respond to the `drain_dataflow` command
- - readoutlib and/or readoutmodules: needs to respond to `stop_trigger_sources` command
- - DQM: needs to respond to the `drain_dataflow` command
-
+ - readoutlib 
+ - flxlibs
 Please use the same branch name!
 
 FSM diagram:
