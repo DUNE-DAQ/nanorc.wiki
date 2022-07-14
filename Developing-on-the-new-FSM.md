@@ -9,10 +9,9 @@ Extra packages to checkout, all of them on the branch `feature/extra_stop_comman
  - DQM
  - dfmodules
  - rcif
-
-Package to left to modify (move them on the list above when done):
- - readoutlib 
  - flxlibs
+
+
 Please use the same branch name!
 
 FSM diagram:
