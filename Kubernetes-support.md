@@ -102,12 +102,12 @@ dbt-create -c -n N22-06-27 swdir # or a later nightly!
 
 ### Clone pocket, daqconf and nanorc's k8s
 Note that `pocket` and `nanorc` need no be in sourcecode!
-```sh
+```
 # cd dunedaq-k8s
 source ~np04daq/bin/web_proxy.sh -p
 cd swdir/sourcecode
 git clone https://github.com/DUNE-DAQ/daqconf.git
-# git clone the other repos listed on step 2 of the daqconf instructions
+# git clone the other repos listed on step 2 of the https://github.com/DUNE-DAQ/daqconf/wiki/Instructions-for-setting-up-a-development-software-area>daqconf instructions
 cd ../
 dbt-workarea-env
 dbt-build
