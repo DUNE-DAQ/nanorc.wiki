@@ -154,21 +154,28 @@ You need to then push the image to the NP04 local images repo:
 
 And that's it!
 <details>
-  <summary>Note: if the instructions after `docker login` didn't work, you can always do it manually:</summary>
-```sh
+
+  <summary>Note: if the instructions after <code>docker login</code> didn't work, you can always do it manually (instructions in the drop down).</summary>
+
+  ```sh
 docker save --output username-image-name-N22-06-27.tar username-image-name:N22-06-27
-```
-That command will create a tar file with the image. Next, you need to `ssh` on `np04-srv-016` and `np04-srv-026` (and `np04-srv-015` if you are not already on it) and `cd` where the tar file is and do:
-```sh
+  ```
+
+  That command will create a tar file with the image. Next, you need to `ssh` on `np04-srv-016` and `np04-srv-026` (and `np04-srv-015` if you are not already on it) and `cd` where the tar file is and do:
+
+  ```sh
 docker load --input username-image-name-N22-06-27.tar
-```
-and check that docker images is correct (you can check size, and, I've just realised, the `IMAGE ID`):
-```sh
+  ```
+
+  and check that docker images is correct (you can check size, and, I've just realised, the `IMAGE ID`):
+
+  ```sh
 docker images
 REPOSITORY                 TAG         IMAGE ID       CREATED        SIZE
 username-image-name        N22-06-27   3e53688480dc   9 hours ago    1.79GB
 ...
-```
+  ```
+
 </details>
 
 ### Generate a configuration
