@@ -1,3 +1,8 @@
+
+# New instructions soon
+The places for testing is here: https://docs.google.com/spreadsheets/d/15vliuqYNvufHopZXSUW8jl8Ki8yDupwpy44ao3ZOWAE/edit?usp=sharing
+
+# Old instructions
 Clone the np04daq-configs and checkout `feature/k8s`, 
 
 ``` 
