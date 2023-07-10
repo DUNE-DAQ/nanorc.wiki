@@ -21,7 +21,7 @@ However, after this step, you need to upload this configuration directory to a d
 upload_conf config_dir configname-username
 ```
  - `config_dir` is the name of the configuration you have just generated with `daqconf_multiru_gen`
- - `configname-username` is the name of the key in the database. Note that this name must be _without_ underscores. Also you should postfix it with your username. For example `config-plasorak`.
+ - `configname-username` is the name of the key in the database. Note that this name must be _without_ underscores (that's the `_` character). Also, you should postfix it with your username. For example `config-plasorak`.
 
 Once you have done that, you can run nanorc as such:
 ```bash
