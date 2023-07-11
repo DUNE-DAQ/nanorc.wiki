@@ -25,7 +25,7 @@ upload_conf config_dir configname-username
 
 Once you have done that, you can run nanorc as such:
 ```bash
-nanorc --pm k8s:/np04-srv-015:30001 db://configname-username session-name
+nanorc --pm k8s:/np04-srv-015:30000 db://configname-username session-name
 ```
 
 Note the `--pm` and the format of the configuration is a bit different than usual.
