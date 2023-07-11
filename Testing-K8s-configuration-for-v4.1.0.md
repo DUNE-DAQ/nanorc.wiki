@@ -12,7 +12,7 @@ So you can add it in you `~/.bashrc`
 The configuration generation process works in the same way as normal:
 
 ```bash
-daqconf_multiru_gen -c config.json config_dir
+daqconf_multiru_gen --force-pm k8s -c config.json config_dir
 ```
 
 However, after this step, you need to upload this configuration directory to a database so that applications can access it from inside the k8s cluster:
