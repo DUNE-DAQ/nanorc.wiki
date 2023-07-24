@@ -23,6 +23,16 @@ upload-conf config_dir configname-username
  - `config_dir` is the name of the configuration you have just generated with `daqconf_multiru_gen`
  - `configname-username` is the name of the key in the database. Note that this name must be _without_ underscores (that's the `_` character) AND without uppercase letters. Also, you should postfix it with your username. For example `config-plasorak`.
 
+Note: if you get an error message like this:
+```bash
+Couldn't upload conf/ to the configuration service (url: 'np04-srv-014:31011') with name: conf-plasorak
+```
+It is generally because you have a web proxy setup, you can therefore do:
+```bash
+source ~np04daq/bin/web_proxy.sh -u
+```
+
+
 Once you have done that, you can run nanorc as such:
 ```bash
 nanorc --pm k8s://np04-srv-015:31000 db://configname-username session-name
